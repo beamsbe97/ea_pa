@@ -1,0 +1,17 @@
+{
+	"version": "0.3.22", 
+	"suite": "unknown_suite", 
+	"function_id": 23, 
+	"function_name": "NQueens", 
+	"maximization": true, 
+	"algorithm": {"name": "Gen8_P10_M0.029_C1.00", "info": "ES Generation 8"},
+	"attributes": ["evaluations", "raw_y"],
+	"scenarios": [
+		{"dimension": 49,
+		"path": "data_f23_NQueens/IOHprofiler_f23_DIM49.dat",
+		"runs": [
+			{"instance": 1, "evals": 2000, "best": {"evals": 513, "y": 6, "x": [0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]}},
+			{"instance": 1, "evals": 2000, "best": {"evals": 706, "y": 5, "x": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]}}
+		]}
+	]
+}

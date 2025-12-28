@@ -1,0 +1,17 @@
+{
+	"version": "0.3.22", 
+	"suite": "unknown_suite", 
+	"function_id": 18, 
+	"function_name": "LABS", 
+	"maximization": true, 
+	"algorithm": {"name": "Gen3_P25_M0.026_C0.80", "info": "ES Generation 3"},
+	"attributes": ["evaluations", "raw_y"],
+	"scenarios": [
+		{"dimension": 50,
+		"path": "data_f18_LABS/IOHprofiler_f18_DIM50.dat",
+		"runs": [
+			{"instance": 1, "evals": 2000, "best": {"evals": 1344, "y": 4.448398576512456, "x": [1, 0, 1, 0, 1, 1, 0, 1, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 1, 1, 0]}},
+			{"instance": 1, "evals": 2000, "best": {"evals": 1418, "y": 3.5410764872521248, "x": [1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1]}}
+		]}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"version": "0.3.22", 
+	"suite": "unknown_suite", 
+	"function_id": 18, 
+	"function_name": "LABS", 
+	"maximization": true, 
+	"algorithm": {"name": "Gen4_P32_M0.005_C0.89", "info": "ES Generation 4"},
+	"attributes": ["evaluations", "raw_y"],
+	"scenarios": [
+		{"dimension": 50,
+		"path": "data_f18_LABS/IOHprofiler_f18_DIM50.dat",
+		"runs": [
+			{"instance": 1, "evals": 2000, "best": {"evals": 460, "y": 3.5410764872521248, "x": [0, 1, 0, 1, 0, 1, 1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1]}},
+			{"instance": 1, "evals": 2000, "best": {"evals": 698, "y": 3.3875338753387534, "x": [0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1]}}
+		]}
+	]
+}
